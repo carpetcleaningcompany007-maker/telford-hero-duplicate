@@ -1,0 +1,11 @@
+/* Make the original street scene more visible in this separate preview. */
+.hero:before {
+  background-image: linear-gradient(rgba(224, 240, 248, .56), rgba(224, 240, 248, .56)), url('../assets/img/shrewsbury-street-background.jpg') !important;
+  filter: blur(4px) !important;
+}
+@media (max-width: 760px) {
+  .hero:before {
+    background-image: linear-gradient(rgba(230, 244, 252, .58), rgba(230, 244, 252, .62)), url('../assets/img/shrewsbury-street-background.jpg') !important;
+    filter: blur(4px) !important;
+  }
+}
